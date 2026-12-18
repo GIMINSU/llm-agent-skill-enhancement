@@ -1,0 +1,13 @@
+# Local-only / private / legacy Drive sync files
+docs/
+tools/
+RCLONE_TEST
+llm-agent-skill-enhancement/
+*.conflict*
+.env
+.env.*
+*.log
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
